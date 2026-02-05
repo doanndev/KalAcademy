@@ -1,0 +1,8 @@
+{
+  "name": "Kal Academy",
+  "description": "A world-class e-learning platform for software engineering, backend, frontend, DevOps, system design, and AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
